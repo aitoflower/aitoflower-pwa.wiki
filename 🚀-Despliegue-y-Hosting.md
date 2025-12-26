@@ -1,5 +1,3 @@
-## 🚀 Despliegue y Hosting
-
 Este proyecto utiliza **Firebase Hosting** y está totalmente automatizado con **GitHub Actions**.
 
 ### 🤖 Automatización de Despliegues
